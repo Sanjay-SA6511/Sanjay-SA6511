@@ -1,16 +1,58 @@
-## Hi there 👋
+# Hi there 👋, I'm Sanjay S A
 
-<!--
-**Sanjay-SA6511/Sanjay-SA6511** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🎓 About Me
 
-Here are some ideas to get you started:
+I am a Master of Computer Applications (MCA) student at Sree Narayana Gurukulam College of Engineering (SNGCE), passionate about software development, problem solving, and continuous learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy building practical applications and exploring new technologies to improve my skills every day.
+
+---
+
+## 💻 Technical Skills
+
+- Python
+- Java
+- C
+- SQL
+- HTML5
+- CSS3
+- Django (Learning)
+- MySQL
+- SQLite
+- Linux
+
+---
+
+## 🚀 Currently Learning
+
+- Django Web Development
+- Advanced Python
+- Software Engineering Best Practices
+
+---
+
+## 📂 Featured Projects
+
+- 🏥 Doctor Appointment System
+- 🤝 Signify – Inclusive Job Portal
+- 🏠 StyloNest – AI Powered Interior Design Platform
+
+---
+
+## 🎯 Interests
+
+- Software Development
+- Artificial Intelligence
+- Computer Networks
+- Problem Solving
+- Open Source
+
+---
+
+## 📫 Contact
+
+📧 Email: **sanjaysa30102003@gmail.com**
+
+📍 Kerala, India
+
+> *"Keep learning. Keep building. Keep improving."* 🚀
